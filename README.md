@@ -27,3 +27,5 @@ A simple Telegram bot using Node.js and node-telegram-bot-api.
    ```
    npm start
    ```
+
+4. Here is the bot which you can access from telegram - @JeetAI_AssistantBot
